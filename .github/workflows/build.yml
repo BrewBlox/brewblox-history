@@ -42,7 +42,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          uv sync
+          uv sync --locked
 
       - name: Pull test images
         # The session fixture that runs `docker compose up` must not spend
