@@ -11,7 +11,7 @@ requires-python = ">=3.11,<4"
 dependencies = [
     "pytimeparse>=1.1.8,<2",
     "redis>=8,<9",
-    "ujson>=5.8.0,<7",
+    "ujson>=6.0.0,<7",
     "sortedcontainers>=2.4.0,<3",
     "fastapi>=0.141,<1",
     "uvicorn[standard]>=0.53,<1",
